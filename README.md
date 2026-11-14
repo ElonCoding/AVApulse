@@ -1,6 +1,5 @@
 # AVApulse: Confidential Payroll Protocol on Avalanche Fuji
 
-> **Submission Notice**: I have submitted this README in my project, and this README is going to be submitted. Here are the assets I have given you.
 
 <div align="center">
   <img src="assets/AVApulse Avalanche Logo.png" alt="AVApulse Logo" width="480" />
